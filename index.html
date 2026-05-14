@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Urban Vogue</title>
+    <link rel="stylesheet" href="brand.css" />
+    <link rel="icon" type="image/png" href="./image/favicon.png" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">
+        <img src="./image/favicon.png" alt="logo" />
+        <h2>Urban Vogue</h2>
+      </div>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="search"
+          placeholder="Search cloth brand..."
+          onkeyup="filterCloth()"
+        />
+      </div>
+    </div>
+
+    <p id="notFound" class="hidden">There are no results for cloth brand</p>
+
+    <div id="clothContainer"></div>
+
+    <script src="brand.js"></script>
+  </body>
+</html>
